@@ -1,7 +1,7 @@
  ### Why is the interface for the *dataprovider* in the Domain project?
  Very simple actually. The Domain project is the "heart" of your application. Ideally you don't want the domain to have a 
  dependency on **any** other project (in your solution). Therefore it's also the domain's responsibility to define a "contract" to which
- implementing projets (dataprovider in this case) have to supply an implementation.
+ implementing projects (dataprovider in this case) have to supply an implementation.
 
  Basically this means that the coupling happens in the API project (Startup.cs).
  
