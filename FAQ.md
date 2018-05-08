@@ -11,6 +11,5 @@
  to the domain layer, it's well formed. In most relational database scenarios, the dataprovider model and the domain model will be (almost) identical, so this step could be ommitted, but for completeness sake, we gave an example anyway.
 
  The next mapping is a mapping from the business model to a DTO model that is useful to the end-user. They don't care how the model looks internally, all they care about is that what comes out of the API is what they expect.  
- **NOTE**: In the future, the mapping from business model to DTO will most likely happen in the controllers (so that the ONLY model used within the domain layer is the business model)
 
  
